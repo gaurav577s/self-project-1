@@ -2,12 +2,12 @@
 Predictive Customer Analytics Pipeline
 # End-to-End Customer Analytics Pipeline
 
-## 📌 Project Goal
+## Project Goal
 The objective of this project was to perform a complete **end-to-end analysis of a large e-commerce dataset**, starting with raw transactional data and ending with a **high-performing machine learning model**. The workflow demonstrates a full range of data skills — from advanced database querying and business intelligence analysis to predictive modeling — solving real-world business problems along the way.
 
 ---
 
-## ⚙️ Phase 1: Data Cleaning & Advanced SQL Analysis
+## Phase 1: Data Cleaning & Advanced SQL Analysis
 We worked with the **Online Retail II dataset** from UCI (~1 million raw transaction records). Using **DuckDB** inside **Google Colab**, we created a clean dataset and extracted key insights.
 
 **Data Cleaning Steps (SQL):**
@@ -24,7 +24,7 @@ We worked with the **Online Retail II dataset** from UCI (~1 million raw transac
 
 ---
 
-## 🤖 Phase 2: Baseline Machine Learning Model
+## Phase 2: Baseline Machine Learning Model
 We moved from descriptive analysis to predictive modeling with Python.
 
 **Feature Engineering:**
@@ -41,7 +41,7 @@ We moved from descriptive analysis to predictive modeling with Python.
 
 ---
 
-## 🚀 Phase 3: High-Performance Model
+## Phase 3: High-Performance Model
 We engineered a stronger solution to address the baseline model’s shortcomings.
 
 **Feature Engineering:**
@@ -62,12 +62,12 @@ We engineered a stronger solution to address the baseline model’s shortcomings
 
 ---
 
-## 🏆 Final Outcome & Key Achievements
-✅ Cleaned and managed a **large-scale messy dataset** into a reliable analysis-ready form.  
-✅ Performed **portfolio-grade SQL analyses** (RFM & Cohort Retention).  
-✅ Built, debugged, and systematically **improved a machine learning pipeline**.  
-✅ Demonstrated a **true end-to-end workflow**: Data Engineering → BI Analytics → Predictive Modeling.  
-✅ Achieved **strong, defensible results** that reflect real-world data science practices.  
+## Final Outcome & Key Achievements
+Cleaned and managed a **large-scale messy dataset** into a reliable analysis-ready form.  
+Performed **portfolio-grade SQL analyses** (RFM & Cohort Retention).  
+Built, debugged, and systematically **improved a machine learning pipeline**.  
+Demonstrated a **true end-to-end workflow**: Data Engineering → BI Analytics → Predictive Modeling.  
+Achieved **strong, defensible results** that reflect real-world data science practices.  
 
 ---
 
