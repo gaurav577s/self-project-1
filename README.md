@@ -71,7 +71,7 @@ Achieved **strong, defensible results** that reflect real-world data science pra
 
 ---
 
-## 📂 Tech Stack
+## Tech Stack
 - **SQL (DuckDB)** for data cleaning & advanced querying.  
 - **Python (Pandas, scikit-learn, XGBoost, Colab)** for modeling.  
 - **Google Colab** for flexible and collaborative development.  
